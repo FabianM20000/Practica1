@@ -1,2 +1,1 @@
-# Practica1
-None to say
+Hola todos..United States' government set struggles before those nations ose nations wishing to strive, despite these ones have shown support to the mentioned
